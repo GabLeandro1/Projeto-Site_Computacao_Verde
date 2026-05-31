@@ -57,7 +57,7 @@ Este site foi desenvolvido com o objetivo de:
 <h2>🛠 Tecnologias Utilizadas</h2>
 <ul>
 <li>Tecnologias usadas: HTML e CSS</li>
-<li>IDE: Visual Studio COde</li>
+<li>IDE: Visual Studio Code</li>
 </ul>
 
 ---
